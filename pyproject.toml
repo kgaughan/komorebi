@@ -122,14 +122,12 @@ select = [
   "SIM",
   "SLOT",
   "T",
-  "T10",
   "TC",
   "TID",
   "TRY",
   "UP",
   "W",
   "YTT",
-
 ]
 ignore = [
   "PGH003",  # Use specific rule codes when ignoring type issues
