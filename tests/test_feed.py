@@ -10,8 +10,6 @@ from komorebi.app import create_app
 @pytest.fixture
 def application():
     return create_app(testing=True)
-    # other setup can go here
-    # add any cleanup here
 
 
 def test_minimal_feed(application):
